@@ -1,0 +1,2 @@
+﻿experiment_id,model,slope_C_per_deg,intercept_C,r_value,R2,p_value,stderr_slope,rmse_C,n
+2,temp_C = slope * phase_unwrapped_deg + intercept,-3.5845025429704482,149.07318508082386,-0.9000571571594843,0.8101028861540126,2.7632186637382587e-05,0.5232649468186347,8.86740598771553,13
